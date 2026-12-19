@@ -42,7 +42,7 @@ Screenshots in the repository were captured from this actual MongoDB-backed brow
 | Application launch | Candidate confirmed the app was running with Atlas connected |
 | `npm.cmd test` after Code0 changes | PASS — 10 tests, 0 failures; includes invalid PUT regression and refined assertions/cleanup |
 | `npm.cmd audit` | 4 critical findings in MongoDB driver dependency chain; remediation pending |
-| Candidate-side isolated integration test and build | Re-run locally; original baseline checks passed |
+| Candidate-side isolated integration test and build | PASS - 1 real MongoDB integration test and production build completed successfully on Windows. |
 
 The candidate-side API tests use a test repository, not the Atlas cluster. The successful Atlas connection is separate evidence. Do not confuse the two.
 

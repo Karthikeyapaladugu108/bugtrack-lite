@@ -207,7 +207,7 @@ See the [detailed Code0 activity log](CODE0-EXPERIENCE.md) for prompts, decision
 - List operations fetch all bugs and filter client-side, appropriate for a small dataset; pagination and server-side filtering are future improvements.
 - No attachments, assignments, notifications or real-time multi-user synchronization. Use the refresh button to fetch external changes.
 - The API health route confirms the process is reachable; it is not a database readiness probe.
-- The original real MongoDB integration test and production build passed in the initial development workspace; the final candidate-side integration/build checks should be rerun locally.
+- Final verification on Windows: All 10 API and schema tests passed, the real MongoDB integration test passed, and the Vite production build completed successfully.
 - Dependency security: the latest candidate-side `npm audit` reported 4 critical findings in the MongoDB driver dependency chain (Mongoose and mongodb-memory-server). A breaking Mongoose upgrade was suggested. Remediation and regression testing remain open; no clean-audit claim is made. The prototype should remain local until the affected dependencies are upgraded and verified.
 
 ## Further reading
